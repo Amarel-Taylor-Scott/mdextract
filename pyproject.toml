@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdextract"
+version = "0.1.0"
+description = "Pull code blocks, GFM tables, headings, lists, links & front matter out of LLM Markdown — deterministically, stdlib only, no markdown library."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["markdown", "llm", "parsing", "extraction", "code-blocks", "tables"]
+dependencies = []
+
+[project.scripts]
+mdextract = "mdextract.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["mdextract"]
