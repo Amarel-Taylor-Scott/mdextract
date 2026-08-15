@@ -1,0 +1,50 @@
+[
+  {
+    "inputs": {
+      "md": "# API guide\n\n## Authentication\n\nUse a bearer token.\n\n### Rotating tokens\n\nRotate monthly.\n\n## Endpoints\n\n1. list users\n2. create user\n3. delete user\n\nThe example below is *inside a fence* and must not leak into structure:\n\n```markdown\n# Not a real heading\n| not | a table |\n- not a list item\n[not a link](nowhere)\n```\n"
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "level": 1,
+        "text": "API guide",
+        "line": 1,
+        "children": [
+          {
+            "level": 2,
+            "text": "Authentication",
+            "line": 3,
+            "children": [
+              {
+                "level": 3,
+                "text": "Rotating tokens",
+                "line": 7,
+                "children": []
+              }
+            ]
+          },
+          {
+            "level": 2,
+            "text": "Endpoints",
+            "line": 11,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "md": "# Only one\n\nbody\n"
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "level": 1,
+        "text": "Only one",
+        "line": 1,
+        "children": []
+      }
+    ]
+  }
+]

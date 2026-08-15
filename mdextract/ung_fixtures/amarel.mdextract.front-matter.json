@@ -1,0 +1,26 @@
+[
+  {
+    "inputs": {
+      "md": "---\ntitle: Users migration\nowner: data-platform\nticket: OPS-2214\n---\n# Users migration\n\nContents as above.\n"
+    },
+    "parameters": {},
+    "expect": {
+      "meta": {
+        "title": "Users migration",
+        "owner": "data-platform",
+        "ticket": "OPS-2214"
+      },
+      "body": "# Users migration\n\nContents as above.\n"
+    }
+  },
+  {
+    "inputs": {
+      "md": "# No front matter\n\njust text\n"
+    },
+    "parameters": {},
+    "expect": {
+      "meta": {},
+      "body": "# No front matter\n\njust text\n"
+    }
+  }
+]

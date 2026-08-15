@@ -1,0 +1,52 @@
+[
+  {
+    "inputs": {
+      "md": "# Migration plan\n\nHere is the schema change you asked for.\n\n```sql\nALTER TABLE users ADD COLUMN last_login TIMESTAMP;\n```\n\nAnd the rollback:\n\n```sql\nALTER TABLE users DROP COLUMN last_login;\n```\n\nApply it with this helper:\n\n```python\ndef migrate(conn):\n    conn.execute(open(\"001.sql\").read())\n```\n\n## Impact\n\n| Table | Rows affected | Downtime |\n| ----- | ------------- | -------- |\n| users | 48210         | none     |\n| sessions | 0          | none     |\n\n## Steps\n\n- back up the users table\n- run the migration\n- verify last_login backfills\n\nSee the [runbook](https://wiki.example.com/runbooks/users-migration) and the\narchitecture sketch ![schema diagram](img/users-schema.png) before starting.\n"
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "header": [
+          "Table",
+          "Rows affected",
+          "Downtime"
+        ],
+        "rows": [
+          [
+            "users",
+            "48210",
+            "none"
+          ],
+          [
+            "sessions",
+            "0",
+            "none"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "md": "| a | b |\n|---|---|\n| 1 | 2 |\n| 3 |"
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "header": [
+          "a",
+          "b"
+        ],
+        "rows": [
+          [
+            "1",
+            "2"
+          ],
+          [
+            "3"
+          ]
+        ]
+      }
+    ]
+  }
+]

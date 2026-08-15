@@ -1,0 +1,21 @@
+[
+  {
+    "inputs": {
+      "md": "# Migration plan\n\nHere is the schema change you asked for.\n\n```sql\nALTER TABLE users ADD COLUMN last_login TIMESTAMP;\n```\n\nAnd the rollback:\n\n```sql\nALTER TABLE users DROP COLUMN last_login;\n```\n\nApply it with this helper:\n\n```python\ndef migrate(conn):\n    conn.execute(open(\"001.sql\").read())\n```\n\n## Impact\n\n| Table | Rows affected | Downtime |\n| ----- | ------------- | -------- |\n| users | 48210         | none     |\n| sessions | 0          | none     |\n\n## Steps\n\n- back up the users table\n- run the migration\n- verify last_login backfills\n\nSee the [runbook](https://wiki.example.com/runbooks/users-migration) and the\narchitecture sketch ![schema diagram](img/users-schema.png) before starting.\n"
+    },
+    "parameters": {},
+    "expect": [
+      {
+        "text": "runbook",
+        "url": "https://wiki.example.com/runbooks/users-migration"
+      }
+    ]
+  },
+  {
+    "inputs": {
+      "md": "# API guide\n\n## Authentication\n\nUse a bearer token.\n\n### Rotating tokens\n\nRotate monthly.\n\n## Endpoints\n\n1. list users\n2. create user\n3. delete user\n\nThe example below is *inside a fence* and must not leak into structure:\n\n```markdown\n# Not a real heading\n| not | a table |\n- not a list item\n[not a link](nowhere)\n```\n"
+    },
+    "parameters": {},
+    "expect": []
+  }
+]
