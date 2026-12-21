@@ -1,8 +1,8 @@
 # mdextract
 
-> Pull the **structured pieces out of LLM Markdown** — code blocks (by language),
+> Pull the **structured pieces out of LLM Markdown** - code blocks (by language),
 > GFM tables (as rows of dicts), the heading outline, lists, links/images, and
-> `---` front matter — **deterministically, stdlib only.** No markdown library,
+> `---` front matter - **deterministically, stdlib only.** No markdown library,
 > no dependencies, no network.
 
 ```python
@@ -17,8 +17,8 @@ links(md)                        # [{'text': 'docs', 'url': 'https://...'}]
 meta, body = front_matter(md)    # ({'title': 'Hello'}, '# Body\n...')
 ```
 
-LLMs love Markdown. The useful bits — the code they wrote, the table they built,
-the outline of what they said — are buried in it. `mdextract` digs them out with
+LLMs love Markdown. The useful bits - the code they wrote, the table they built,
+the outline of what they said - are buried in it. `mdextract` digs them out with
 a handful of small, string-aware scanners. Crucially, anything inside a
 ` ``` ` fence is **never** mis-read as a heading, table, list, or link.
 
@@ -26,7 +26,7 @@ a handful of small, string-aware scanners. Crucially, anything inside a
 
 You asked the model for an answer and got back prose wrapped around three code
 blocks, a comparison table, and a bulleted list. You want the *data*, not a
-rendered document — and you'd rather not pull in a CommonMark parser (and its
+rendered document - and you'd rather not pull in a CommonMark parser (and its
 HTML model) to get it.
 
 ## API
@@ -72,7 +72,7 @@ trailing cells become `""`; cells past the header are dropped.
 ```python
 headings(md)   # [{"level": 1, "text": "Title", "line": 1}, ...]   (ATX # .. ######)
 outline(md)    # the same headings nested into a tree of {..., "children": [...]}
-lists(md)      # [["one", "two"], ["first", "second"]]  — runs of -/*/+ or 1. items
+lists(md)      # [["one", "two"], ["first", "second"]]  - runs of -/*/+ or 1. items
 ```
 
 ### Front matter
@@ -82,7 +82,7 @@ meta, body = front_matter(md)
 ```
 
 If the document opens with a `---` fence, the simple `key: value` lines inside
-become a dict (values stay strings, surrounding quotes stripped — *not* full
+become a dict (values stay strings, surrounding quotes stripped - *not* full
 YAML) and `body` is everything after. No front matter → `({}, md)`.
 
 ### Links & images
@@ -112,11 +112,11 @@ flag it prints the code blocks.
 ## How it works
 
 A single fence scanner walks the document once and records which lines live
-inside a code block. Every other extractor — headings, tables, lists, links —
+inside a code block. Every other extractor - headings, tables, lists, links -
 consults that record and skips fenced lines, so example Markdown a model put
 *inside* a code block is returned as code, never mistaken for real structure.
 The rest is a few focused regexes over the remaining lines. All deterministic,
-all `re` and string ops — no parser, no AST, no network.
+all `re` and string ops - no parser, no AST, no network.
 
 ## Layout
 
@@ -129,4 +129,15 @@ mdextract/
   cli.py        the `mdextract` command
 ```
 
-MIT. Stdlib only — no dependencies, no network, no API keys.
+MIT. Stdlib only - no dependencies, no network, no API keys.
+
+See [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for Markdown, CommonMark, and GFM prior-art references and clean-room implementation notes.
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+`mdextract` provides the deterministic **DocGraph** extraction layer in the **CodeGraph + DocGraph -> `org-brain-generator` `v0.8.0` Multi-Silo Org Brain pipeline**, turning Markdown headings, GFM tables, fenced code blocks, front matter, and links into structured signals scored across continuous `0-100%` (`0-100`) Analog Confidence, Signal Strength, and Contention levels with **`70%` (`70/100`) Default Usable Confidence** (retaining sub-`70%` draft signals in the manifold with their exact `0-100` score).
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib `v0.8.0` Multi-Silo Analog `0-100` Epistemic Org Brain generator (`37+` CLI subcommands, Obsidian vault sync, STDIO + HTTP `/mcp/v1` MCP server).
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based continuous `0-100%` Analog Confidence, Signal Strength, and Contention playgrounds.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader) - Calibrate organizational context signals across continuous `0-100` epistemic levels (`70%` Default Usable Confidence).
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain Context Vault tiers.

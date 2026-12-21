@@ -1,0 +1,22 @@
+# mdextract
+
+> Pure-stdlib, fence-aware DocGraph Markdown extractor (`mdextract`) for pulling fenced code blocks by language, GFM pipe tables as row dictionaries, nested ATX heading outlines, lists, links/images, and `---` front matter into the Multi-Silo Analog 0-100 Org Brain pipeline.
+
+## Core Documentation & Modules
+
+- [README.md](README.md): Python API, single-pass fence-isolation design, and CLI flags (`--code`, `--tables`, `--headings`, `--links`, `--front-matter`).
+- [SKILL.md](SKILL.md): Agent skill quickstart, CodeGraph + DocGraph -> `org-brain-generator` `v0.8.0` Multi-Silo pipeline integration (`70%` / `70/100` Default Usable Confidence), and guardrails.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Foundational Markdown, CommonMark fence semantics, and GitHub Flavored Markdown (GFM) table specifications.
+- [LICENSE](LICENSE): MIT License.
+- [mdextract/blocks.py](mdextract/blocks.py): Shared backtick/tilde fence scanner (`CodeBlock`, `code_blocks`, `first_code`).
+- [mdextract/tables.py](mdextract/tables.py): GFM pipe-table parsers (`tables`, `raw_tables`).
+- [mdextract/structure.py](mdextract/structure.py): `headings`, nested `outline`, `lists`, and `front_matter`.
+- [mdextract/links.py](mdextract/links.py): Inline `links` and `images` extractors.
+- [mdextract/cli.py](mdextract/cli.py): Command-line interface (`mdextract`).
+
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable `v0.8.0` Multi-Silo Analog `0-100` Epistemic Org Brain generator fusing CodeGraph + DocGraph signals (`70%` Default Usable Confidence) with `37+` CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based continuous `0-100%` Analog Confidence, Signal Strength, and Contention playgrounds.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Calibrate organizational documents and repository signals across continuous `0-100` epistemic scales with `70/100` (`70%`) Default Usable Confidence.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain Context Vault tiers weighted by Indexed Context Signals (`0-100` Confidence & Strength).
