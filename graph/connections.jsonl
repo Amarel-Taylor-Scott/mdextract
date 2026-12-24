@@ -1,0 +1,20 @@
+{"from": "github:Amarel-Taylor-Scott/mdextract", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#cli", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#code-blocks", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#front-matter", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#how-it-works", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#layout", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#links--images", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#multi-silo-analog-0-100-org-brain-pipeline--ecosystem", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#tables", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/README.md#the-problem", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/SKILL.md", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/__init__.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/blocks.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/cli.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/links.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/structure.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/tables.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/mdextract/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/mdextract/tests", "to": "github:Amarel-Taylor-Scott/mdextract", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
